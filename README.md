@@ -29,6 +29,7 @@ Building things. Breaking limits. Learning nonstop.
 
 * Email: [aryanahirrao18@gmail.com](mailto:aryanahirrao18@gmail.com)
 * Linkedln: www.linkedin.com/in/aaryan-ahirrao-19a562249
+* Portfolio: https://aaryan-portfolio-five.vercel.app/
   
 ### 📊 GitHub Stats
 ![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
