@@ -13,7 +13,7 @@ Building things. Breaking limits. Learning nonstop.
 
 ### ⚡ Tech Stack
 
-`Python` `Java` `C` `IoT` `Cloud` `SQL` `AWS` `GCP` 
+`Python` `Java` `C` `IoT` `Cloud` `SQL` `AWS` `GCP` `AI` `Agentic AI` 
 
 ### 🎯 Focus
 
@@ -24,6 +24,7 @@ Building things. Breaking limits. Learning nonstop.
 ### 🚀 Featured Project
 - 🎥 Smart Attendance System (ESP32-CAM)
   - YouTube Video Optimizer
+  - kaam-setu 
     
 ### 📫 Connect
 
